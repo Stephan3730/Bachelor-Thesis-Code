@@ -1,0 +1,12 @@
+# Rstudio project files
+.Rproj.user
+.Rhistory
+.RData
+.Ruserdata
+
+#renv bib
+renv
+.positai
+
+# Mac 
+.DS_store
